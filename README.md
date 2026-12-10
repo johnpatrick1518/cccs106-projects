@@ -4,7 +4,6 @@ Academic Year 2025-2026
 
 ## Student Information 
 **Student Name:** John Patrick Panoy
-**Student ID:** 231003879
 **Section:** BSCS 3B
 **Date:** September 3 2025
 
@@ -20,6 +19,10 @@ Academic Year 2025-2026
 
 ## Module1_final/ - Module 1 final project 
 - `module1_final/` - Final integrated project (TBD)
+
+## Additional coursework
+
+The repository also includes a Week 3 Flet login application with a MySQL connection helper, and a Module 6 weather app configuration that loads environment variables. These exercises need their own database/schema or configuration and dependencies. Use fictional sample data and do not commit credentials or API keys. No complete regression suite or production deployment is claimed.
 
 ## Technologies Used
 - **Python 3.8+** - Main programming language
